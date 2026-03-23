@@ -4,20 +4,20 @@
   переключая тему
 */
 
-:root.theme-light {
+.page.theme_light {
   --title-color: #FFC2E6;
   --text-color: #353430;
   --sub-text-color: #353430;
   --accent-color: #ff8dcb;
-  --button-color:#353430;
+  --btn-color:#353430;
   --backgroung-image: url(../images/cover-image-light.png);
 }
 
-.theme-light .decorative__element {
+.theme_light .decorative__element {
   display: none;
 }
 
-.theme-light .header__theme-menu-button:hover {
+.theme_light .header__theme-menu-button:hover {
   border: 1px solid rgba(50, 49, 45, 0.40);
 }
 
@@ -27,7 +27,7 @@
     --text-color: #353430;
     --sub-text-color: #353430;
     --accent-color: #ff8dcb;
-    --button-color:#353430;
+    --btn-color:#353430;
     --backgroung-image: url(../images/cover-image-light.png);
   }
   .decorative__element {
@@ -37,16 +37,15 @@
   .header__theme-menu-button:hover {
     border: 1px solid rgba(50, 49, 45, 0.40);
   }
-
-  .frame::before {
-  border-top: 1px solid var(--text-color);
-  border-right: 1px solid var(--text-color);
-}
-
-.frame::after {
-  border-bottom: 1px solid var(--text-color);
-  border-left: 1px solid var(--text-color);
-}
 }  
 
+
+@media (min-width: 1024px) {
+  .header__title {
+    text-shadow: 4px 4px 0 #FF0070;
+  }
+  .footer__title {
+    text-shadow: 4px 4px 0 #FF0070;
+  }
+}
 
