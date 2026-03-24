@@ -4,7 +4,7 @@
   переключая тему
 */
 
-.page.theme_dark {
+:root.theme-dark {
   --title-color: #DB00FF;
   --text-color: #F1B2CE;
   --sub-text-color: #000028;
@@ -13,10 +13,10 @@
   --backgroung-image: url(../images/cover-image-dark.png);
 }
 
-.theme_dark .decorative__element {
+.theme-dark .decorative__element {
   display: flex;
 }
 
-.theme_dark .header__theme-menu-button:hover {
+.theme-dark .header__theme-menu-button:hover {
   border: 1px solid rgba(255, 0, 112, 0.40);
 }
